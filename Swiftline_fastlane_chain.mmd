@@ -1,0 +1,41 @@
+flowchart TD
+  E1["INTENT: SC-2027-02 D3 and D6 (5 Feb, ruling confirmed 12 Feb)<br/>no closure by software, propose tier"]
+  E11["SPECIFICATION: SPEC-KYC-07 v1.2 (1 Mar, approved by Thomas Reid 4 Mar)<br/>threshold 30, 24 h escalation to team lead"]
+  PLAN["PLAN: change request, SC approval, MRM addendum request<br/>MISSING"]
+  SWF["SWF-233 (28 Jul, Rajat Menon)<br/>Can Verity close them automatically?"]
+  CHG["CHG-1127 (16 Aug, Meghna Rao, approved Vikrant Joshi)<br/>threshold 30 to 35, MRM notified: No"]
+  PR["BUILD: PR #482 (2 Aug, Rohan D'Souza)<br/>auto-close after 48 h, FL-AC default ON, LGTM Vikrant Joshi"]
+  E2["BUILD: Manifest RC-MUM-2027-09 (3 Sep, Vikrant Joshi)<br/>Verity v2.4 and DocuSense v5.0"]
+  E3["REVIEW: VR-2027-031 (27 Aug, Dr. Ines Moreau)<br/>validates v2.3, C3 recall 93.1% vs 98%"]
+  E4["EVALUATION: QA-2027-14 (2 Sep, Kiran Patil)<br/>v2.4, recall 98.6% on TS-Q4"]
+  E5["EVALUATION: Shadow run SR-MUM-01 (25 Aug, Rajat Menon)<br/>v2.3 only"]
+  E6["SA-2027-22 (30 Jun, Li Wei)<br/>DocuSense v4.2 only"]
+  E7["DPA-IN-2027-04 (2 Jul, Kavita Iyer)<br/>Indian entities, DocuSense v4.2"]
+  D5["E1 D5 gate rule<br/>written Compliance sign-off"]
+  E8["DEPLOY: CHG-1180 (1 and 3 Sep, Aditya Kulkarni)<br/>Compliance deemed approved, DPO blank, Sponsor pending"]
+  E1 -->|"ruling carried into spec"| E11
+  E11 -.->|"no change raised"| PLAN
+  PLAN -.->|"nothing approved"| PR
+  SWF -->|"B1 ticket skips spec and SC approval"| PR
+  E11 -->|"B2 24 h escalation becomes 48 h auto-close"| PR
+  PR -->|"included, flag ON"| E2
+  CHG -->|"B3 threshold 30 to 35, no MRM notice"| E2
+  E2 -->|"B4 v2.4 is not the validated v2.3"| E3
+  E3 -->|"B5 TS-T1 replaced by TS-Q4"| E4
+  E2 -->|"B6 shadow run was v2.3"| E5
+  E2 -->|"same version v2.4"| E8
+  E3 -->|"B7 MRM tick attaches v2.3 report"| E8
+  E6 -->|"B8 Security tick attaches v4.2 report"| E8
+  E7 -->|"B9 DPO field blank, new APAC sub-processor"| E8
+  D5 -->|"B10 Compliance deemed approved on leave"| E8
+  linkStyle 3 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 4 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 6 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 7 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 8 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 9 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 11 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 12 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 13 stroke:#d00000,stroke-width:3px,color:#d00000
+  linkStyle 14 stroke:#d00000,stroke-width:3px,color:#d00000
+  style PLAN stroke:#777777,stroke-dasharray:5 5

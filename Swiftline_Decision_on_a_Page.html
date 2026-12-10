@@ -1,0 +1,83 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Decision on a page: Mumbai go-live</title>
+<style>
+:root{--ink:#16202B;--muted:#5B6773;--line:#D5DCE3;--paper:#F6F8FA;--red:#B3261E;--green:#1B7F4B;--amber:#B26A00;--blue:#0B4F6C;--freeze:#E7E9EC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1600px;background:var(--paper);color:var(--ink);font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;padding:34px 44px;font-size:16px;line-height:1.35}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--ink);padding-bottom:12px}
+h1{font-size:40px;font-weight:700;letter-spacing:-.5px;line-height:1.05}
+h1 span{color:var(--red)}
+.sub{color:var(--muted);font-size:14px;text-align:right}
+.decision{margin:14px 0 16px;background:var(--ink);color:#fff;padding:12px 20px;font-size:21px;font-weight:600;display:flex;gap:26px;align-items:center}
+.decision b{color:#FFD27A}
+.grid{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:20px}
+h2{font-size:17px;font-weight:700;margin-bottom:8px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.reason{display:grid;grid-template-columns:30px 1fr;gap:8px;margin-bottom:9px}
+.reason i{font-style:normal;font-weight:700;background:var(--red);color:#fff;width:26px;height:26px;border-radius:13px;text-align:center;line-height:26px;font-size:14px}
+.reason b{display:block}
+.ev{color:var(--muted);font-size:12.5px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600}
+.tl{background:#fff;border:1px solid var(--line);padding:12px 14px;margin-bottom:14px}
+.bar{position:relative;height:124px;margin:6px 22px 0}
+.day{position:absolute;top:0;bottom:0;border-left:1px solid var(--line)}
+.lab{position:absolute;font-size:11px;color:var(--muted);top:108px;transform:translateX(-50%)}
+.frz{position:absolute;top:0;bottom:16px;background:var(--freeze)}
+.mk{position:absolute;font-size:12px;font-weight:600;white-space:nowrap}
+.pt{position:absolute;width:13px;height:13px;border-radius:7px;transform:translate(-50%,0)}
+.rc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;text-align:center;margin-bottom:6px}
+.rc div{background:#fff;border:1px solid var(--line);padding:8px 4px}
+.rc strong{display:block;font-size:26px;line-height:1.1}
+.say{background:#fff;border-left:5px solid var(--blue);padding:9px 12px;font-size:14px}
+ol{padding-left:19px}
+ol li{margin-bottom:6px}
+footer{margin-top:12px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:7px}
+</style></head><body>
+<header><h1>Mumbai go-live: <span>do not go on 13 September</span></h1>
+<div class="sub">Go/No-Go Thu 9 Sep 2027 for Eleanor Vance<br>Prepared Tue 7 Sep (role-play agreements of 8 Sep added)<br>Project Swiftline, Verity v2.4</div></header>
+<div class="decision"><div>PAUSE. Re-gate Thu 30 Sep.</div><div>Earliest go-live: <b>Mon 4 Oct 2027, 06:00 IST</b></div><div style="font-size:15px;font-weight:400;opacity:.9">A planning target, not a commitment: it needs five written sign-offs</div></div>
+<div class="grid">
+<section><h2>Four reasons that stop 13 September</h2>
+<div class="reason"><i>1</i><div><b>The release is not the validated model</b>MRM validated v2.3, the release is v2.4. Condition C3 is open: PEP recall 93.1% against 98% on transliterated names.<div class="ev">E2, E3, E4. MRP-3</div></div></div>
+<div class="reason"><i>2</i><div><b>Auto-close breaks KYC-1</b>FL-AC closes files after 48 h, default ON. The ruling is no closure by software, and the regulator was told analysts approve everything.<div class="ev">E9, E11, E1 D3, E16</div></div></div>
+<div class="reason"><i>3</i><div><b>New vendor version never assessed</b>DocuSense v5.0 adds an APAC sub-processor. Security and DPO cover v4.2 only.<div class="ev">E6, E7, E2</div></div></div>
+<div class="reason"><i>4</i><div><b>The gate sign-offs are not valid</b>Compliance "deemed approved" while Thomas Reid was on leave, DPO blank, MRM and Security attach old reports.<div class="ev">E8, E17, E1 D5</div></div></div>
+<p class="ev" style="margin-top:6px">Also: no September window remains. The fastest MRM route ends Fri 24 Sep, the first freeze day (CF-1).</p>
+</section>
+<section>
+<div class="tl"><h2>New go-live date against the Q3 freeze</h2>
+<div class="bar" id="bar"></div></div>
+<h2>Path to yes: owner and date (2027)</h2>
+<table><tr><th>What</th><th>Owner</th><th>Date</th></tr>
+<tr><td>Threshold back to 30, FL-AC removed from code, reviewed by Omar Siddiqui</td><td>Vikrant Joshi</td><td>Mon 13 Sep</td></tr>
+<tr><td>PT-19 evaluation on TS-T1 to MRM</td><td>Meghna Rao</td><td>Mon 13 Sep</td></tr>
+<tr><td>Written confirmation of those three items to MRM</td><td>Akash (AI TPM)</td><td>Fri 10 Sep, noon</td></tr>
+<tr><td>MRM focused addendum, TS-T1 recall at least 98%</td><td>Dr. Ines Moreau</td><td>13 to 24 Sep</td></tr>
+<tr><td>Drift monitor owner, thresholds, tested alert</td><td>Arjun Bhat</td><td>Before 13 Sep</td></tr>
+<tr><td>v5.0 reassessment and fresh sub-processor approval</td><td>Li Wei, Kavita Iyer</td><td>Wed 29 Sep</td></tr>
+<tr><td>CAB record corrected, delegate rule, written Compliance sign-off</td><td>Aditya Kulkarni, Thomas Reid</td><td>9 to 30 Sep</td></tr>
+<tr><td>Re-gate with five written sign-offs</td><td>Eleanor Vance</td><td>Thu 30 Sep</td></tr></table>
+</section>
+<section><h2>RC-1 is not at stake</h2>
+<div class="rc"><div><strong>480</strong>backlog on 31 Aug, from 3,200</div><div><strong>91%</strong>in 15 days, August (target 95%)</div><div><strong>30 Sep</strong>surge of 39 runs to here</div></div>
+<p class="ev" style="margin-bottom:12px">E16, E1 D2. RC-1 is met by the surge, whether or not Verity is live.</p>
+<h2>What to tell the supervisors</h2>
+<div class="say">"Mumbai goes live after Model Risk Management has re-validated the corrected release. Analysts approve every onboarding decision. The commitment for 30 September is met through the analyst surge." No new date is given before the 30 Sep decision. Compliance clears the wording first.</div>
+<h2 style="margin-top:14px">Asks of the sponsor</h2>
+<ol><li>Accept the pause and 4 Oct as a planning target.</li><li>Approve the holding wording above with Thomas Reid.</li><li>Decide weekend analyst cover by Fri 10 Sep (Rajat Menon sends the number).</li><li>Decide any surge extension past 30 Sep: all 39 analysts USD 175,500 a month (above the USD 150,000 headroom, R08), a weekend rota of up to 12 about USD 54,000 (ESTIMATE). Natalie Brooks prices it by 15 Sep.</li><li>Endorse the rule: no response means not approved.</li></ol>
+</section></div>
+<footer>Not yet known: how long Li Wei's v5.0 reassessment and Kavita Iyer's assessment take (MISSING). The 10-business-day MRM review is only offered if all three items arrive by Mon 13 Sep. If PT-19 misses 98%, go-live moves to between Mon 4 Oct and Mon 25 Oct or later. Sources: Case Pack E1 to E17 and the Swiftline governance package.</footer>
+<script>
+const bar=document.getElementById('bar');const W=bar.clientWidth;const d0=new Date(2027,8,9),d1=new Date(2027,9,6);const span=(d1-d0)/864e5;
+const X=(m,d)=>((new Date(2027,m-1,d)-d0)/864e5)/span*W;
+const f=document.createElement('div');f.className='frz';f.style.left=X(9,24)+'px';f.style.width=(X(10,1)-X(9,24))+'px';bar.appendChild(f);
+const ft=document.createElement('div');ft.className='mk';ft.style.cssText='left:'+(X(9,24)+4)+'px;top:86px;color:#5B6773;font-weight:400;font-size:11px';ft.textContent='Q3 freeze 24-30 Sep';bar.appendChild(ft);
+for(const [m,d] of [[9,9],[9,13],[9,20],[9,27],[10,4]]){const l=document.createElement('div');l.className='lab';l.style.left=X(m,d)+'px';l.textContent=(d)+' '+(m==9?'Sep':'Oct');bar.appendChild(l);}
+function pt(m,d,c,t,top,al){const p=document.createElement('div');p.className='pt';p.style.left=X(m,d)+'px';p.style.top=top+'px';p.style.background=c;bar.appendChild(p);const k=document.createElement('div');k.className='mk';k.style.top=(top-2)+'px';k.style.color=c;if(al=='r'){k.style.right=(W-X(m,d)+12)+'px'}else{k.style.left=(X(m,d)+12)+'px'};k.textContent=t;bar.appendChild(k);}
+pt(9,9,'#16202B','Go/No-Go',2);
+pt(9,13,'#B3261E','13 Sep blocked',24);
+const a=document.createElement('div');a.style.cssText='position:absolute;height:8px;background:#0B4F6C;top:56px;left:'+X(9,13)+'px;width:'+(X(9,24)-X(9,13))+'px';bar.appendChild(a);
+const at=document.createElement('div');at.className='mk';at.style.cssText='color:#0B4F6C;top:68px;left:'+(X(9,13))+'px';at.textContent='MRM addendum 13-24 Sep';bar.appendChild(at);
+pt(9,30,'#B26A00','Re-gate 30 Sep',2,'r');
+pt(10,4,'#1B7F4B','Go-live Mon 4 Oct',44,'r');
+</script></body></html>
